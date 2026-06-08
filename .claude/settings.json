@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pnpm -v)",
+      "Bash(echo \"pnpm: $\\(pnpm -v 2>&1\\)\")",
+      "Bash(npm -v)",
+      "Bash(echo \"npm: $\\(npm -v 2>&1\\)\")",
+      "Bash(pnpm typecheck *)",
+      "Bash(pnpm rebuild *)",
+      "Bash(node -e \"require\\('esbuild'\\)\")",
+      "Bash(node install.js)",
+      "Bash(echo \"exit=$?\")",
+      "Bash(node_modules/.bin/vite build *)",
+      "Bash(pnpm config *)",
+      "Bash(timeout 5 pnpm run typecheck)",
+      "Bash(pnpm run *)",
+      "Bash(node_modules/.bin/vite --host --port 5173)",
+      "Bash(curl -s -o /dev/null -w \"root: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(node_modules/.bin/tsc --noEmit)",
+      "Bash(node_modules/.bin/vitest run *)",
+      "Bash(curl -s -o /dev/null -w \"dev server: %{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173/)",
+      "Bash(echo \"tsc exit $?\")"
+    ]
+  }
+}
