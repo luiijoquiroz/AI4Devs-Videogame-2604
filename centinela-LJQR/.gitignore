@@ -1,0 +1,6 @@
+node_modules
+*.local
+
+# dist/ se versiona a proposito: la app se sirve estaticamente desde el
+# index.html de la raiz (centinela-LJQR/dist/index.html) sin paso de build,
+# como exige el repo AI4Devs. Reconstruir con `pnpm build`.
